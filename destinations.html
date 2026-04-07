@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Wanderlust Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Wander<span>lust.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="hero" style="height: 40vh; min-height: 300px; background-image: linear-gradient(rgba(10, 25, 47, 0.6), rgba(10, 25, 47, 0.9)), url('images/paris.png');">
+        <div class="container" style="text-align: center;">
+            <div class="hero-content" style="margin: 0 auto;">
+                <h1>Destinations</h1>
+                <p>Discover hand-picked spots for your next big adventure.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destinations Grid -->
+    <section class="featured">
+        <div class="container">
+            <div class="grid-3">
+                <!-- Using same image assets to represent different regions -->
+                
+                <!-- Destination 1 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/paris.png" alt="Paris">
+                    </div>
+                    <div class="card-content">
+                        <div class="location"><i class="fas fa-map-marker-alt"></i> Europe</div>
+                        <h3>Paris, France</h3>
+                        <p>Enjoy the rich history, incredible food, and romantic atmosphere.</p>
+                        <div class="card-footer">
+                            <span class="price">$1,299<span style="font-size:0.8rem;color:#777">/person</span></span>
+                            <a href="booking.html?dest=Paris" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 2 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/bali.png" alt="Bali">
+                    </div>
+                    <div class="card-content">
+                        <div class="location"><i class="fas fa-map-marker-alt"></i> Asia</div>
+                        <h3>Bali, Indonesia</h3>
+                        <p>Temples, beaches, and scenic rice terraces await you.</p>
+                        <div class="card-footer">
+                            <span class="price">$899<span style="font-size:0.8rem;color:#777">/person</span></span>
+                            <a href="booking.html?dest=Bali" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 3 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="images/hero.png" alt="Maldives">
+                    </div>
+                    <div class="card-content">
+                        <div class="location"><i class="fas fa-map-marker-alt"></i> Indian Ocean</div>
+                        <h3>The Maldives</h3>
+                        <p>Luxuriate in your private water villa over vibrant coral reefs.</p>
+                        <div class="card-footer">
+                            <span class="price">$2,499<span style="font-size:0.8rem;color:#777">/person</span></span>
+                            <a href="booking.html?dest=Maldives" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 4 -->
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <!-- Reuse asset with filter for variety -->
+                        <img src="images/paris.png" style="filter: hue-rotate(90deg);" alt="Rome">
+                    </div>
+                    <div class="card-content">
+                        <div class="location"><i class="fas fa-map-marker-alt"></i> Europe</div>
+                        <h3>Rome, Italy</h3>
+                        <p>Walk through history as you explore the Colosseum and Vatican.</p>
+                        <div class="card-footer">
+                            <span class="price">$1,150<span style="font-size:0.8rem;color:#777">/person</span></span>
+                            <a href="booking.html?dest=Rome" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+               <!-- Destination 5 -->
+               <div class="card">
+                <div class="card-img-wrapper">
+                    <!-- Reuse asset with filter for variety -->
+                    <img src="images/bali.png" style="filter: saturate(1.5);" alt="Kyoto">
+                </div>
+                <div class="card-content">
+                    <div class="location"><i class="fas fa-map-marker-alt"></i> Asia</div>
+                    <h3>Kyoto, Japan</h3>
+                    <p>Serene bamboo forests, traditional temples, and geisha districts.</p>
+                    <div class="card-footer">
+                        <span class="price">$1,550<span style="font-size:0.8rem;color:#777">/person</span></span>
+                        <a href="booking.html?dest=Kyoto" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 6 -->
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <!-- Reuse asset with filter for variety -->
+                    <img src="images/hero.png" style="filter: sepia(0.5) hue-rotate(180deg);" alt="Santorini">
+                </div>
+                <div class="card-content">
+                    <div class="location"><i class="fas fa-map-marker-alt"></i> Europe</div>
+                    <h3>Santorini, Greece</h3>
+                    <p>Beautiful whitewashed homes built onto the cliff sides overlooking the sea.</p>
+                    <div class="card-footer">
+                        <span class="price">$1,850<span style="font-size:0.8rem;color:#777">/person</span></span>
+                        <a href="booking.html?dest=Santorini" class="btn btn-primary" style="padding: 8px 16px;">Select</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px; color: white;">Wander<span>lust.</span></div>
+                    <p>Your premium gateway to world's most luxurious destinations and bespoke travel experiences.</p>
+                </div>
+                <div class="footer-col">
+                    <p>&copy; 2026 Wanderlust Travel Agency.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Wanderlust Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Wander<span>lust.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="hero" style="height: 40vh; min-height: 300px; background-image: linear-gradient(rgba(10, 25, 47, 0.6), rgba(10, 25, 47, 0.9)), url('images/bali.png');">
+        <div class="container" style="text-align: center;">
+            <div class="hero-content" style="margin: 0 auto;">
+                <h1>Book Your Trip</h1>
+                <p>Fill out the form below to secure your spot.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <h2 class="section-title">Reservation <span>Form</span></h2>
+                
+                <form id="bookingForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 890">
+                        </div>
+                        <div class="form-group">
+                            <label for="destination">Destination *</label>
+                            <select id="destination" name="destination" required>
+                                <option value="" disabled selected>Select Destination</option>
+                                <option value="Paris">Paris, France</option>
+                                <option value="Bali">Bali, Indonesia</option>
+                                <option value="Maldives">Maldives</option>
+                                <option value="Rome">Rome, Italy</option>
+                                <option value="Kyoto">Kyoto, Japan</option>
+                                <option value="Santorini">Santorini, Greece</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="package">Select Package *</label>
+                            <select id="package" name="package" required>
+                                <option value="" disabled selected>Select Package</option>
+                                <option value="Silver">Silver Package (3N/4D)</option>
+                                <option value="Gold">Gold Package (5N/6D)</option>
+                                <option value="Platinum">Platinum Package (7N/8D)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Travel Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group full">
+                            <label for="people">Number of People *</label>
+                            <input type="number" id="people" name="people" min="1" max="20" required placeholder="1">
+                        </div>
+                        <div class="form-group full">
+                            <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 8px;">Confirm Booking</button>
+                        </div>
+                    </div>
+                    <div id="formMessage"></div>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px; color: white;">Wander<span>lust.</span></div>
+                    <p>&copy; 2026 Wanderlust Travel Agency.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Auto-select dropdown options if navigated from URL parameters
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const destination = urlParams.get('dest');
+            const package = urlParams.get('package');
+            
+            if(destination) {
+                const destSelect = document.getElementById('destination');
+                for(let i=0; i<destSelect.options.length; i++) {
+                    if(destSelect.options[i].value === destination) destSelect.selectedIndex = i;
+                }
+            }
+            if(package) {
+                const pkgSelect = document.getElementById('package');
+                for(let i=0; i<pkgSelect.options.length; i++) {
+                    if(pkgSelect.options[i].value === package) pkgSelect.selectedIndex = i;
+                }
+            }
+        });
+    </script>
+</body>
+</html>

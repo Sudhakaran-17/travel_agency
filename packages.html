@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages | Wanderlust Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Wander<span>lust.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="hero" style="height: 40vh; min-height: 300px; background-image: linear-gradient(rgba(10, 25, 47, 0.6), rgba(10, 25, 47, 0.9)), url('images/hero.png');">
+        <div class="container" style="text-align: center;">
+            <div class="hero-content" style="margin: 0 auto;">
+                <h1>Our Travel Packages</h1>
+                <p>Compare our packages and find the perfect match for your needs.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Packages Table -->
+    <section class="packages-section">
+        <div class="container">
+            <div class="table-responsive">
+                <table class="package-table">
+                    <thead>
+                        <tr>
+                            <th>Features & Specs</th>
+                            <th>Silver Package</th>
+                            <th>Gold Package <span style="font-size:0.8rem; background:var(--primary); padding:3px 8px; border-radius:10px;">Popular</span></th>
+                            <th>Platinum Package</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Duration</strong></td>
+                            <td>3 Nights / 4 Days</td>
+                            <td>5 Nights / 6 Days</td>
+                            <td>7 Nights / 8 Days</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Accommodation</strong></td>
+                            <td>3-Star Hotels</td>
+                            <td>4-Star Hotels</td>
+                            <td>5-Star Luxury Resorts</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Transportation</strong></td>
+                            <td>Shared Transfers</td>
+                            <td>Private Car</td>
+                            <td>Luxury Chauffeur & VIP Lounge</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Meals</strong></td>
+                            <td>Breakfast Only</td>
+                            <td>Half Board (Breakfast + Dinner)</td>
+                            <td>All-Inclusive</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Guided Tours</strong></td>
+                            <td><i class="fas fa-times" style="color:#d9534f"></i> No</td>
+                            <td><i class="fas fa-check" style="color:#5cb85c"></i> Yes (Group)</td>
+                            <td><i class="fas fa-check" style="color:#5cb85c"></i> Yes (Private)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Customer Rating</strong></td>
+                            <td><i class="fas fa-star" style="color:#f39c12"></i> 4.2 / 5.0</td>
+                            <td><i class="fas fa-star" style="color:#f39c12"></i> 4.7 / 5.0</td>
+                            <td><i class="fas fa-star" style="color:#f39c12"></i> 5.0 / 5.0</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Price (Starting From)</strong></td>
+                            <td class="price">$599</td>
+                            <td class="price">$1,199</td>
+                            <td class="price">$2,499</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><a href="booking.html?package=Silver" class="btn btn-primary">Select Silver</a></td>
+                            <td><a href="booking.html?package=Gold" class="btn btn-primary">Select Gold</a></td>
+                            <td><a href="booking.html?package=Platinum" class="btn btn-primary" style="background:var(--dark);">Select Platinum</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px; color: white;">Wander<span>lust.</span></div>
+                    <p>Your premium gateway to world's most luxurious destinations and bespoke travel experiences.</p>
+                </div>
+                <div class="footer-col">
+                    <p>&copy; 2026 Wanderlust Travel Agency.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Slightly populate url params if needed, though they just navigate to booking.html.
+    </script>
+</body>
+</html>
